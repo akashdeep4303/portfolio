@@ -1,4 +1,4 @@
-declare module 'gsap-trial/SplitText' {
+declare module 'gsap/SplitText' {
   export class SplitText {
     chars: HTMLElement[];
     words: HTMLElement[];
@@ -14,7 +14,7 @@ declare module 'gsap-trial/SplitText' {
   }
 }
 
-declare module 'gsap-trial/ScrollSmoother' {
+declare module 'gsap/ScrollSmoother' {
   import { ScrollTrigger } from 'gsap/ScrollTrigger';
   
   export class ScrollSmoother {

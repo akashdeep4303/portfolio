@@ -264,10 +264,7 @@ Contributions, issues, and feature requests are welcome! Feel free to check the 
 
 ## 👤 Author
 
-**Moncy Yohannan**
-- Portfolio: [Your Portfolio URL]
-- GitHub: [@yourusername](https://github.com/yourusername)
+**Akash Deep**
 
----
 
 ⭐ If you like this project, please give it a star on GitHub!
